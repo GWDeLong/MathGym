@@ -17,27 +17,27 @@ Below you can find links to the main website which has in-person Math Gym hours 
 
 ## Quick Links
 
-[MAT 1093 -- Precalculus][1093]{: .btn .mr-2 .text-center }
-[MAT 1213/1214 -- Calculus I][1213]{: .btn .text-center }
+[MAT 1093 -- Precalculus][1093]{: .btn .mr-2 }
+[MAT 1213/1214 -- Calculus I][1213]{: .btn }
 
 ## Main Website
 
-- [UT San Antonio Math Gym](https://sciences.utsa.edu/mathematics/students/math-gym.html)
+[UT San Antonio Math Gym](https://sciences.utsa.edu/mathematics/students/math-gym.html){: .btn .mr-2 }
 
 ## General Resources
 
-- [Unit Circle](/MathGym/courses/MAT1093/#the-unit-circle)
-- [Graphing Calculator](https://www.desmos.com/calculator)
-- [Textbooks](https://openstax.org/subjects/math)
-- [Great Lecture Notes](https://tutorial.math.lamar.edu)
-- [Studying Mathematics Guide](https://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx)
+[Unit Circle](/MathGym/courses/MAT1093/#the-unit-circle){: .btn .mr-2 }
+[Graphing Calculator](https://www.desmos.com/calculator){: .btn .mr-2 }
+[Textbooks](https://openstax.org/subjects/math){: .btn .mr-2 }
+[Great Lecture Notes](https://tutorial.math.lamar.edu){: .btn .mr-2 }
+[Studying Mathematics Guide](https://tutorial.math.lamar.edu/Extras/StudyMath/HowToStudyMath.aspx){: .btn .mr-2 }
 
 ## Browse by Topic
 
-- [MAT 1093 -- Precalculus][1093]
+[MAT 1093 -- Precalculus][1093]{: .btn .mr-2 }
 <!--- - MAT 1133 -- Calculus for Business -->
 <!--- - MAT 1193 -- Calculus for Biosciences -->
-- [MAT 1213/1214 -- Calculus I][1213]
+[MAT 1213/1214 -- Calculus I][1213]{: .btn .mr-2 }
 <!--- - MAT 1223/1224 -- Calculus II -->
 <!--- - MAT 1313 -- Algebra and Number Systems -->
 <!--- - MAT 2213/2214 -- Calculus III -->
