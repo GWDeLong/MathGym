@@ -17,7 +17,9 @@ Below you can find links to the main website which has in-person Math Gym hours 
 
 ## Quick Links
 
-<a href="javascript:void(0)" class="button button_block">Block Button</a>
+<a href="/MathGym/courses/MAT1093/">Precalculus</a>
+
+<a href="/MathGym/courses/MAT1213/">Precalculus</a>
 
 
 ## Main Website
