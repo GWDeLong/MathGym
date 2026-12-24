@@ -36,7 +36,7 @@ katex: true
 
 # Textbook
 
-- [Topics in Precalculus](https://utsa.pressbooks.pub/precalculus/)
+[Topics in Precalculus](https://utsa.pressbooks.pub/precalculus/){: .btn .mr-2 }
 
 # The Unit Circle
 

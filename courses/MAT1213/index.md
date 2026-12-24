@@ -36,7 +36,7 @@ katex: true
 
 # Textbook
 
-- [Calculus - Volume 1](https://openstax.org/details/books/calculus-volume-1?Book%20details)
+[Calculus - Volume 1](https://openstax.org/details/books/calculus-volume-1?Book%20details){: .btn .mr-2 }
 
 # Limits
 
