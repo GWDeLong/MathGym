@@ -15,6 +15,12 @@ Welcome to the Math Gym Resources Website created by G. DeLong.
 
 Below you can find links to the main website which has in-person Math Gym hours and the link to the virtual Math Gym, as well as useful formula sheets, YouTube recommendations, etc.
 
+## Quick Links
+
+<a href="/MathGym/courses/MAT1093/" class="button button_block">Precalculus</a>
+
+<a href="/MathGym/courses/MAT1213/" class="button button_block">Calculus I</a>
+
 ## Main Website
 
 - [UT San Antonio Math Gym](https://sciences.utsa.edu/mathematics/students/math-gym.html)
