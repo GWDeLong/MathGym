@@ -17,8 +17,8 @@ Below you can find links to the main website which has in-person Math Gym hours 
 
 ## Quick Links
 
-[MAT 1093 -- Precalculus][1093]{: .btn .mr-2 }
-[MAT 1213/1214 -- Calculus I][1213]{: .btn }
+[MAT 1093 -- Precalculus][1093]{: .btn .mr-2 .text-center }
+[MAT 1213/1214 -- Calculus I][1213]{: .btn .text-center }
 
 ## Main Website
 
